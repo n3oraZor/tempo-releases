@@ -6,6 +6,16 @@
     <description>Nouvelles versions de Clark Mail</description>
     <language>fr</language>
     <item>
+      <title>Clark Mail 1.8.0</title>
+      <pubDate>Wed, 09 Dec 2026 15:38:01 +0000</pubDate>
+      <sparkle:version>202612091532</sparkle:version>
+      <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Une fenêtre qui s&#x27;adapte, un mode vocal tout à la voix</h3><ul><li>La fenêtre s&#x27;adapte à sa largeur : dans une petite fenêtre, la barre du haut garde tous ses boutons, sans rien couper. Les moins utilisés se rangent sous « ⋯ » et la recherche devient une loupe.</li><li>Un bouton réduit à son icône affiche son nom dès que la souris passe dessus.</li><li>La barre latérale se règle à la souris, entre une largeur mini et une largeur maxi : elle ne peut plus envahir la fenêtre. Dans une petite fenêtre, la poignée entre la liste et l&#x27;email se tire plus loin.</li><li>Mode vocal : Clark Mail vous répond à voix haute, phrase par phrase, sans attendre d&#x27;avoir fini d&#x27;écrire. Plus besoin de regarder l&#x27;écran, la conversation reste écrite pour qui veut relire.</li><li>Le début de votre phrase n&#x27;est plus perdu à l&#x27;ouverture du micro. Et avant d&#x27;agir, Clark Mail dit ce qu&#x27;il va faire : « Créer « Déjeuner avec Léa » ? Dites oui ou non. »</li><li>Cliquez sur la ligne « À : … » d&#x27;un email pour voir tous les destinataires. Pour chacun : lui écrire, répondre à lui seul, lui transférer l&#x27;email ou copier son adresse. « Copier toutes les adresses » reprend toute la liste.</li><li>« Préparé par Clark » propose moins, et mieux : plus de réponse à une newsletter, plus de relance d&#x27;un échange déjà clos.</li><li>Nouveau sur ses cartes : Supprimer, « Pas besoin de relancer » et « Ne plus proposer de réponse pour … ». Une réponse qui reste à compléter n&#x27;est jamais envoyée telle quelle.</li></ul>]]></description>
+      <enclosure url="https://github.com/n3oraZor/tempo-releases/releases/download/v1.8.0/ClarkMail.dmg" length="20362746" type="application/octet-stream"
+                 sparkle:edSignature="Ua1zydCS/jQghp9mbl7ydrckSb+65mycz98RtDKhhEch73KA0u4loZTF2a/V24VEcdHp0eQ5MuZ2OfXMJ2HmDw=="/>
+    </item>
+    <item>
       <title>Clark Mail 1.7.7</title>
       <pubDate>Fri, 27 Nov 2026 01:34:26 +0000</pubDate>
       <sparkle:version>202611270129</sparkle:version>
