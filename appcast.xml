@@ -6,6 +6,16 @@
     <description>Nouvelles versions de Clark Mail</description>
     <language>fr</language>
     <item>
+      <title>Clark Mail 1.8.1</title>
+      <pubDate>Mon, 14 Dec 2026 19:29:36 +0000</pubDate>
+      <sparkle:version>202612141925</sparkle:version>
+      <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Les emails non lus se voient d&#x27;un coup d&#x27;œil</h3><ul><li>Un point bleu marque les emails non lus, comme dans Mail d&#x27;Apple et sur l&#x27;iPhone. Une fois l&#x27;email lu, le point disparaît.</li><li>La couleur de chaque compte est maintenant une petite pastille sur la photo de l&#x27;expéditeur : on ne la confond plus avec un email non lu.</li><li>Mise en route de l&#x27;IA : la carte Mistral indique « par Mistral AI », comme les cartes de Claude et de ChatGPT.</li></ul>]]></description>
+      <enclosure url="https://github.com/n3oraZor/tempo-releases/releases/download/v1.8.1/ClarkMail.dmg" length="20358534" type="application/octet-stream"
+                 sparkle:edSignature="KDklVP3rkVR/OTODivbtdDhERnZ4TWH8LMgw1A9ufvFrkIS5Ggw2h+CsgZYeG7+gY+1Axm3U3Lni/f9C6nQOAw=="/>
+    </item>
+    <item>
       <title>Clark Mail 1.8.0</title>
       <pubDate>Wed, 09 Dec 2026 15:38:01 +0000</pubDate>
       <sparkle:version>202612091532</sparkle:version>
