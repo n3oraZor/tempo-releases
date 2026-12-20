@@ -6,6 +6,16 @@
     <description>Nouvelles versions de Clark Mail</description>
     <language>fr</language>
     <item>
+      <title>Clark Mail 1.8.3</title>
+      <pubDate>Sun, 20 Dec 2026 15:40:41 +0000</pubDate>
+      <sparkle:version>202612201537</sparkle:version>
+      <sparkle:shortVersionString>1.8.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Des conversations plus faciles à lire</h3><ul><li>Dans une conversation, chaque réponse ne montre plus que ce qu&#x27;elle ajoute. Les messages précédents qu&#x27;elle reprend se rangent derrière « Afficher le message cité », comme dans Gmail.</li><li>Un clic sur le haut d&#x27;un message le replie en une ligne : on passe facilement d&#x27;un message à l&#x27;autre.</li><li>Les photos envoyées dans le corps d&#x27;un email, même très lourdes (une photo prise au téléphone), s&#x27;affichent maintenant.</li><li>Le rappel d&#x27;une réunion reste affiché après l&#x27;heure de début, pour la rejoindre facilement même en retard.</li></ul>]]></description>
+      <enclosure url="https://github.com/n3oraZor/tempo-releases/releases/download/v1.8.3/ClarkMail.dmg" length="20394514" type="application/octet-stream"
+                 sparkle:edSignature="cXyXn2niaCrHmCxr668pEA0zVY0mO9noNZWHtNWju5qBHCQBuYdaHqNbwNQ+aKFzknAd5YZcpoiaoI968mP9BA=="/>
+    </item>
+    <item>
       <title>Clark Mail 1.8.2</title>
       <pubDate>Tue, 15 Dec 2026 10:53:33 +0000</pubDate>
       <sparkle:version>202612151048</sparkle:version>
